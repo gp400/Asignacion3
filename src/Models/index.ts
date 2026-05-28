@@ -1,0 +1,9 @@
+export { ActivoFijo } from "./ActivoFijo";
+export { AsientoContable } from "./AsientoContable";
+export { Empresa } from "./Empresa";
+export { Moneda } from "./Moneda";
+export { MovimientoContable } from "./MovimientoContable";
+export { RegistroContable } from "./RegistroContable";
+export { TipoAsiento } from "./TipoAsiento";
+export { TipoMovimiento } from "./TipoMovimiento";
+export { TotalesAsiento } from "./TotalesAsiento";
